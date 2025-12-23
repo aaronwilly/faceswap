@@ -32,17 +32,12 @@ pip install -r requirements.txt
 
 3. **Download the face swap model**:
    
-   The `inswapper_128.onnx` model is required for face swapping. You have two options:
-
-   **Option A: Automatic download** (may work on first use)
-   ```bash
-   python download_model.py
-   ```
-   
-   **Option B: Manual download**
+   The `inswapper_128.onnx` model is required for face swapping. Download it manually:
    1. Visit: https://huggingface.co/deepinsight/inswapper
    2. Download `inswapper_128.onnx`
    3. Place it in the `models/` directory
+   
+   Note: The model may also be downloaded automatically on first use by InsightFace.
 
 ## Quick Start
 
@@ -162,8 +157,6 @@ faceswap/
 ├── face_swap_pipeline.py  # Core face swap pipeline
 ├── dataset_manager.py     # Dataset management utilities
 ├── config.py              # Configuration settings
-├── download_model.py      # Model download helper
-├── example.py             # Example usage script
 ├── requirements.txt       # Python dependencies
 ├── dataset/               # Reference faces dataset (auto-created)
 ├── models/                # AI models (auto-created)
