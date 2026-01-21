@@ -294,10 +294,10 @@ def show_face_swap():
     )
     
     if uploaded_file is not None:
-        # Display input image (resized to 512x512 for display)
+        # Display input image (resized to 128x128 for display)
         input_image = Image.open(uploaded_file)
-        input_image_display = input_image.resize((512, 512), Image.Resampling.LANCZOS)
-        st.image(input_image_display, caption="Input Image", width=512)
+        input_image_display = input_image.resize((128, 128), Image.Resampling.LANCZOS)
+        st.image(input_image_display, caption="Input Image", width=128)
         
         # Options
         col1, col2 = st.columns(2)
@@ -355,12 +355,12 @@ def show_face_swap():
                     
                     config.USE_GFPGAN = original_enhance
                 
-                # Display result (resized to 512x512 for display)
+                # Display result (resized to 128x128 for display)
                 result_image = Image.open(output_path)
-                result_image_display = result_image.resize((512, 512), Image.Resampling.LANCZOS)
+                result_image_display = result_image.resize((128, 128), Image.Resampling.LANCZOS)
                 
                 st.success("✅ Face swap completed!")
-                st.image(result_image_display, caption="Result", width=512)
+                st.image(result_image_display, caption="Result", width=128)
                 
                 # Download button
                 with open(output_path, "rb") as file:
